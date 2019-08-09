@@ -138,7 +138,7 @@ Are you an awardee and have a success story to share?  [Tell us about it](https:
 &nbsp;
 &nbsp;
 
-8. Push your changes!
+8. **Push your changes!**
 
 If the page isn't loading your updates, check the server logs. They should help point out where something has gone wrong!
 
