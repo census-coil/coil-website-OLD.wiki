@@ -127,12 +127,25 @@ Are you an awardee and have a success story to share?  [Tell us about it](https:
 
 &nbsp;
 &nbsp;
+
 6. **Add style!** Create a new .scss file with any classes you reference, in the _scss folder.
+
+&nbsp;
+&nbsp;
+
 7. **Add your new .scss file to the master style sheet.** That is located in `/public/css/style.css`.
+
+&nbsp;
+&nbsp;
+
 8. Push your changes!
 
 If the page isn't loading your updates, check the server logs. They should help point out where something has gone wrong!
 
 ***
+
+&nbsp;
+&nbsp;
+
 ## _Want to contribute to this repository? Submit a PR or reach out to us! _
 
