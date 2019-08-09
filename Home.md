@@ -1,11 +1,14 @@
 # Welcome to the coil-website wiki!
 
-
+&nbsp;
+&nbsp;
+&nbsp;
 ## Setup
 
 Review the README. Setup is pretty simple, and just requires that you have Docker installed and running when you try to launch the local server.
 
-
+&nbsp;
+&nbsp;
 ## How this is structured
 
 /
@@ -112,4 +115,6 @@ Are you an awardee and have a success story to share?  [Tell us about it](https:
 
 If the page isn't loading your updates, check the server logs. They should help point out where something has gone wrong!
 
-Want to contribute to this repository? Submit a PR or reach out to us! 
+***
+## _Want to contribute to this repository? Submit a PR or reach out to us! _
+
