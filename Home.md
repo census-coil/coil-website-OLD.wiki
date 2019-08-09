@@ -147,5 +147,5 @@ If the page isn't loading your updates, check the server logs. They should help 
 &nbsp;
 &nbsp;
 
-## _Want to contribute to this repository? Submit a PR or reach out to us! _
+## Want to contribute to this repository? Submit a PR or reach out to us! 
 
