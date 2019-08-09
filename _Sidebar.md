@@ -1,1 +1,1 @@
-A General Guide
+[https://github.com/census-coil/coil-website/wiki](Primer)
